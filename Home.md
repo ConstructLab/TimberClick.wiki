@@ -1,7 +1,7 @@
-NAME TO INVENT Manual
+INSERT NAME Manual
 ===============
 
-This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can maintain it. The other idea is our open source design can improve over time through the collaboration of many people.
+This manual is the main resource for both **building and maintaining** a CONSTRUCLTAB CONNECTOR. The basic idea is, when you build it you can maintain it. The other idea is our open source design can improve over time through the collaboration of many people.
 
 ![Lasersaur](http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_n.jpg)![Lasersaur](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_n.jpg)
 
