@@ -5,7 +5,7 @@ This manual is the main resource for both **building and maintaining** a life an
 
 EDIT TEXT!!!
 
-![TimberClick](https://github.com/ConstructLab/TimberClick/blob/master/TimberClick1.jpg)![TimberClick](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_n.jpg)
+![TimberClick](https://github.com/ConstructLab/TimberClick/blob/master/TimberClick1.jpg)![TimberClick](https://github.com/ConstructLab/TimberClick/blob/master/TimberClick2.jpg)
 
 * Specifications
   * [System Overview](overview)
