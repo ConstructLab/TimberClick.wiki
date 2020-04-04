@@ -23,8 +23,7 @@ EDIT TEXT!!!
   * [LaserTags](lasertags)
   * [Inkscape Template](inkscape)
 * Community
-  * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur) - join the discourse!
-  * [IRC Chat](http://webchat.freenode.net/?channels=lasersaur) - irc.freenode.net #lasersaur
+  * [Mailing List ?](https://......) - join the discourse!
   * [Map of Builders](http://...........) - add yourself!
   * [Instagram Images](https://www.instagram.com/explore/tags/TimberClick/) - add yours with #TimberClick
   * [Vimeo Videos](https://vimeo.com/search/sort:date/format:thumbnail?q=TimberClick) - tag your videos "TimberClick"
@@ -34,13 +33,4 @@ EDIT TEXT!!!
   * [Time-Lapse of the Build](https://.....................)
   * [Video Overview of the system](https://.................)
   * [photo documentation](http://www.flickr.com/photos/...........)
-* Please consider [supporting the project](http://labs.nortd.com/lasersaur/#feed)
 
-
-<br>
-<table>
-<tr><td><strong>DISCLAIMER:</strong></td></tr>
-<tr><td>
-~~Please be aware that operating a self-built laser cutter can be dangerous and requires full awareness of the risks involved. NORTD Labs does not warrant for any contents of the manual and does not assume any risks whatsoever with regard to the contents of this manual or the machine assembled by you. NORTD Labs further does not warrant for and does not assume any risks whatsoever with regard to any parts of the machine contained in this manual which are provided by third parties. You need to have the necessary experience in handling high-voltage electrical devices and class 4 laser beams to build the machine described in this manual. Otherwise you should seek professional advice for building the machine.~~
-</td></tr>
-</table>
