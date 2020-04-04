@@ -25,7 +25,7 @@ EDIT TEXT!!!
 * Community
   * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur) - join the discourse!
   * [IRC Chat](http://webchat.freenode.net/?channels=lasersaur) - irc.freenode.net #lasersaur
-  *  ~~[Map of Builders](http://maps.google.com/maps/ms?msid=212793647571970047289.0004a1eb83351b9926511&msa=0) - add yourself! ~~
+  * [Map of Builders](http://...........) - add yourself!
   * [Instagram Images](https://www.instagram.com/explore/tags/TimberClick/) - add yours with #TimberClick
   * [Vimeo Videos](https://vimeo.com/search/sort:date/format:thumbnail?q=TimberClick) - tag your videos "TimberClick"
 * Downloads
@@ -33,9 +33,7 @@ EDIT TEXT!!!
 * Other Docs
   * [Time-Lapse of the Build](https://.....................)
   * [Video Overview of the system](https://.................)
-  * [ITP's photo documentation](http://www.flickr.com/photos/greentulips/sets/72157630003201811/) (outdated)
-  * [Pax Modern's photo documentation](http://www.flickr.com/photos/77171978@N02/sets/72157629442984600/) (outdated)
-  * [CW&T's photo documentation](http://www.flickr.com/photos/cwwang/sets/72157630319998790/) (outdated)
+  * [photo documentation](http://www.flickr.com/photos/...........)
 * Please consider [supporting the project](http://labs.nortd.com/lasersaur/#feed)
 
 
