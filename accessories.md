@@ -3,12 +3,13 @@ Accessories
 
 [Home](Home) |
 
-The Lasersaur [BOM](bom) comprises everything to make laser cutting possible. Still, for production use the system needs to be complemented with a few more accessories:
+The TimberClick [BOM](bom) comprises everything to build fast usable structures. Still, for use as supporting structure the system should be complemented with a few more accessories:
 
-- Fire Extinguisher
+- Lamps
 - Work Surface
-- Air Assist
-- Air Exhaust
+- Wall Surface
+- Fabrick
+- Ratchet
 
 Lamps
 -----------------
@@ -57,9 +58,7 @@ Please see the [list archive](https://groups.google.com/forum/#!forum/lasersaur)
 ### Suppliers
 
 - [Grainger (US)](http://www.grainger.com)
-- [McMaster (US)](http://www.mcmaster.com/)
-- Ebay, search for "hydroponics centrifugal fan"
-- [Maschinengrosshandel.de (EU)](http://www.maschinengrosshandel.de) ("Radialventilator")
+
 
 
 Ratchet
