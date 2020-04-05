@@ -18,10 +18,10 @@ LINKS!!!!!!!
 Tools
 ------------------------
 
-*pre-drill die
-*ruler
-*pencil
-*power drill and drill bits: M3, M5, M6, M16 (next imperial sizes are ok)
-*wrench M13
-*hacksaw
+* pre-drill die
+* ruler
+* pencil
+* power drill and drill bits: M3, M5, M6, M16 (next imperial sizes are ok)
+* wrench M13
+* hacksaw
 
