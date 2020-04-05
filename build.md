@@ -25,3 +25,15 @@ Tools
 * wrench M13
 * hacksaw
 
+
+General Tips
+------------------------
+
+
+* For construction details use the CAD model.
+* In the CAD model use the Distance/Measurement tool to get all the positional specs you may be missing in these step-by-step instructions.
+* Think ahead when planing the next steps and familiarize yourself with all the parts (esp. screw sizes).
+* Try to keep frame tolerances under 0.5mm (0.02") and build on a flat surface.
+* Tighten frame screws well but not brutally tight. To figure out the maximum force try braking a nut by over-tightening.
+* When you run into problems consult the TimberClick mailing list. A good description of what you need help with (possibly also some images) will go a long way for getting good answers.
+
