@@ -1,7 +1,7 @@
 How to get a TimberDick
 ===============
 
-[Home](Home) | Intro | [Build Guide](http://lasersaur.com/manual/build/) | [Software](software)
+[Home](Home) | Intro | [Build Guide](http://lasersaur.com/manual/build/) |
 
 Welcome to the Timberclick project!
 
