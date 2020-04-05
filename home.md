@@ -20,8 +20,6 @@ EDIT TEXT!!!
   * [Accessories](accessories)
 * Operation
   * [Maintenance Guide](operation)
-  * [LaserTags](lasertags)
-  * [Inkscape Template](inkscape)
 * Community
   * [Mailing List ?](https://......) - join the discourse!
   * [Map of Builders](http://...........) - add yourself!
