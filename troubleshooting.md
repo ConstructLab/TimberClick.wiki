@@ -4,8 +4,7 @@ Troubleshooting Common Problems
 
 Complex systems can fail in prolific ways. This page serves as a collection of common problems and how to solve them. Alternatively search our [mailing list](https:) archive and also do not hessitate to post yourself.
 
-
-Cutting Precision and Sporadic Offsets
+It doesn't click
 --------------------------------------
 The following deals with some common problems regarding cutting accuracy. Accuracy issues below 1mm are very often related to adjustment shortcomings at the belts, rollers, and/or optics. Accuracy issues above 1mm are evidence for deeper mechanical or electrical problems. For details see [Stepper Motors Losing Steps](#stepper-motors-losing-steps). 
 
@@ -15,8 +14,7 @@ This is probably the number one cause for small offsets (sub-mm). Due to a loose
 #### Belt/Y-Cart Alignment
 The y-cart has two belts which assure the perpendicularity of this cart. The lack of alignment rotates the cart along its vertical center axis. Always make sure this cart is perpendicular to the rails. Especially adjusting y-belt tension can cause misalignment. To adjust, loosen one shaft coupling's set screw, push the y-cart all way back gainst its end stops, and retighten the set screw.
 
-
-Stepper Motors Losing Steps
+Too much play, not ridgid
 ---------------------------
 Losing steps is a fairly common issue with stepper motor systems. It is caused by either the gantry having too much resistance (rail or belt) or the stepper too little torque. You fix it by making sure the gantry is aligned and clean and the motors are functioning properly.
 
