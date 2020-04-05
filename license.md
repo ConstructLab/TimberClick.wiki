@@ -8,7 +8,7 @@ TimberClick Reference Design
 TimberClick Manual
 ----------------
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">The TimberClick manual</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. This applies to all text and media published under http://lasersaur.com/manual/ unless noted otherwise. Images of the Lasersaur name/logo are licensed under CC-NC-ND as decribed further down.
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">The TimberClick manual</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>. This applies to all text and media published under http://constructlab.net/projects/timberclick/ unless noted otherwise. Images of the TimberClick name/logo are licensed under CC-NC-ND as decribed further down.
 
 
 TimberClick Name/Logo
