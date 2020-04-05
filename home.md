@@ -15,7 +15,7 @@ EDIT TEXT!!!
   * [Licensing Information](license)
 * Building Process
   * [Getting Started](start)
-  * [Step-by-Step Build Instructions](http://lasersaur.com/manual/build/)
+  * [Step-by-Step Build Instructions](build)
   * [Troubleshooting](troubleshooting)
   * [Accessories](accessories)
 * Operation
