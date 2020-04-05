@@ -8,9 +8,9 @@ Before starting a build make sure to read the [System Overview](overview) and [G
 Resources
 ------------------------
 
-*CAD models
-*BOM
-*Community
+* CAD models
+* BOM
+* Community
 
 LINKS!!!!!!!
 
