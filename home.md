@@ -1,7 +1,7 @@
-TimberClick Manual
+_**TimberFast Manual**_
 ===============
 
-This manual is the main resource for both **building and maintaining** a life and work supporting structure using a quick wood connector called **Timberclick**. The basic idea is, when you build it you can maintain it. The other idea is our open source design can improve over time through the collaboration of many people.
+This manual is the main resource for both **building and maintaining** a life and work supporting structure using a quick wood connector called _**TIMBERFAST**_. The basic idea is, when you build it you can maintain it. The other idea is our open source design can improve over time through the collaboration of many people.
 
 How to build a temporary supporting structure that is able to facilitate and spark a collective energy, while not falling prey to wasting human energy and resources?
 Temporary occupations are an interesting tool to swiftly adapt buildings to new needs. Due to its fast character choices are made instantly and directly get a physical result. The downside in the temporal context is that material budgets and time research long-term interesting material choices are limited. 
@@ -24,8 +24,8 @@ Our aim is to transform the correlation of temporary occupation architecture and
 Scandinvian Lumber Standard (SLS) seemed the way to go.
 SLS, The European counterpart of Canadian Lumber Standard (CLS) is a widely produced construction wood. It is usually manufactured from kiln-dried fir, pine, or spruce. It is then treated, planed, and finished with rounded edges to create accurate and precise tolerances. Due to its curved edges and smooth finish SLS is easy to handle and ferry. It’s strength and durability over other types of wood timber make it ideal for construction and internal structural work. Because it’s available in varying lengths and widths it minimizes cutting thus eliminating waste.
 
-Constructlab developed a simple yet effective connection piece combining the versatility of scaffolding connections with inexpensive timber. One connector is capable of connecting 3 SLS beams in all three axis, while allowing secondary materials to be added on the structure.
-This publication is made to offer different interactions with building. Is it building something from scratch with a set of connectors and a bundle of SLS, or altering structures that were already placed earlier in a ConstructLab project, transporting structures to a new context. We believe the act of building can become a liberating tool in the current pressured landscape of temporary occupations.
+Constructlab proposes a simple yet effective connection piece, _**TIMBERFAST**_, combining the versatility of scaffolding connections with inexpensive timber. One connector is capable of connecting 3 SLS beams in all three axis, while allowing secondary materials to be added on the structure.
+This publication is made to offer different interactions with the concept of constructing. Is it building something from scratch with a set of connectors and a bundle of SLS beams, or altering structures that were already placed earlier in a ConstructLab project or transporting structures to a new context. We believe the act of building should become a liberating tool in the current pressured landscape of temporary occupations.
 
 
 
