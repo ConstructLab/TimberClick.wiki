@@ -11,7 +11,7 @@ Constructlab identified three ways of dealing with modular and temporary structu
 3. The material is assembled in a specific structure and is never taken apart, the structure moves in its totality.
 We wanted to explore the second method further as they seem to give the most freedom, however this method is challenging to achieve when time and budgets are limited.
 Through researching all sorts of building methods in these contexts we noticed a lot of different modular connecting elements, scaffolding and pallet racking systems recurred a lot. These systems are used for all sorts of purposes by using a similar kind of clicking connection. The downside is the price and thus the barrier to using (or hacking) many of them in a temporary setting is high. We became interested in developing a system to connect widely available inexpensive sustainable building materials that are connected in a similar way as these rack systems. Our challenge became to develop a connector that gives the possibility to
-1) Design and build structures that can be put together and taken apart 2) Design structures that can be altered and further built upon infinitely 3) Combine secondary materials on a structure using the same connector
+1. Design and build structures that can be put together and taken apart, 2. Design structures that can be altered and further built upon infinitely and 3. Combine secondary materials on a structure using the same connector
 
 Timber became a logical central element for the system, because of its durability, low CO2 impact and cost-efficiency. 
 In temporary architecture single use of wood occurs commonly, destroying the material after the project.
